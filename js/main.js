@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- 4. Efecto de Escritura Dinámica (Typing Effect) ---
   const words = [
     'Frontend Developer',
-    'Estudiante de Informática en la UCLA',
+    'Estudiante de Ingeniería en Informática en la UCLA',
     'Especialista en HTML, CSS y JavaScript',
     'Creadora de Experiencias Web Modernas'
   ];

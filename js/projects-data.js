@@ -47,7 +47,7 @@ const projectsData = [
     title: "Simulador de Algoritmos UCLA",
     category: "ucla",
     categoryName: "Proyecto Académico UCLA",
-    description: "Visualizador interactivo de estructuras de datos y algoritmos de ordenamiento desarrollado durante la carrera de Informática en la UCLA.",
+    description: "Visualizador interactivo de estructuras de datos y algoritmos de ordenamiento desarrollado durante la carrera de Ingeneria en Informática en la UCLA.",
     fullDescription: "Herramienta didáctica creada para la comunidad de estudiantes de informática de la UCLA en Barquisimeto. Permite observar paso a paso la ejecución de algoritmos como BubbleSort, Quicksort, pilas y colas con animaciones gráficas en el DOM.",
     image: "assets/images/project-4.svg",
     tags: ["JavaScript", "Algoritmos", "DOM Manipulation", "UCLA", "CSS3"],
